@@ -25,29 +25,29 @@ This helps reveal which factors contribute most to employees leaving.
 
 🧩 3. Clustering of Employees Who Left
 
-*Employees who left were grouped using unsupervised learning:
+Employees who left were grouped using unsupervised learning:
 
-Clustering based on satisfaction levels, project count, work hours, evaluation score, etc.
+-Clustering based on satisfaction levels, project count, work hours, evaluation score, etc.
 
-Helps identify common patterns among employees who resigned.
+-Helps identify common patterns among employees who resigned.
 
 ⚖️ 4. Handling Class Imbalance with SMOTE
 
 Because fewer employees leave compared to those who stay:
 
-SMOTE upsampling is used to balance the dataset
+-SMOTE upsampling is used to balance the dataset
 
-Ensures fair training for machine-learning models
+-Ensures fair training for machine-learning models
 
 🤖 5. Machine Learning Model Training (5-Fold Cross-Validation)
 
 Three different models are trained and compared:
 
-Logistic Regression
+1. Logistic Regression
 
-Random Forest Classifier
+2. Random Forest Classifier
 
-Gradient Boosting Model
+3. Gradient Boosting Model
 
 Cross-validation ensures stable and generalizable results.
 
@@ -55,11 +55,11 @@ Cross-validation ensures stable and generalizable results.
 
 Models are evaluated using:
 
-ROC Curve & AUC Score
+-ROC Curve & AUC Score
 
-Confusion Matrix
+-Confusion Matrix
 
-Accuracy, precision, recall, and F1-score
+-Accuracy, precision, recall, and F1-score
 
 These metrics help determine which model performs best at predicting attrition.
 
@@ -67,8 +67,8 @@ These metrics help determine which model performs best at predicting attrition.
 
 Based on predicted attrition probabilities:
 
-High-risk employees are identified
+-High-risk employees are identified.
 
-Strategies are generated such as workload balancing, salary adjustments, engagement programs, etc.
+-Strategies are generated, such as workload balancing, salary adjustments, and engagement programs.
 
 This makes the project useful for HR teams to prevent attrition before it happens.
